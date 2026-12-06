@@ -13,6 +13,7 @@ test('Aether Atmosphere 0.4.1 targets the Pelican rc.5 theme picker', () => {
     assert.equal(manifest.version, '0.4.1');
     assert.doesNotMatch(manifest.description, /preview|beta|test build/i);
     assert.equal(manifest.panel_version, '1.0.0-rc.5');
+    assert.equal(manifest.update_url, 'https://pelican.dev/plugins/aether-ui/update.json');
     assert.equal(JSON.parse(read('package.json')).version, manifest.version);
     assert.ok(!('meta' in manifest));
 });
