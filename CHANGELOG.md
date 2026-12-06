@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.1 — Pelican Panel v1.0.0-rc.5 compatibility
+
+- Target rc.5 exactly, bump version and update tests, installation and release documentation.
+- Confirm rc.4/rc.5 upstream HasTheme, HasPluginSettings, ThemeService and EnvironmentWriterTrait source is unchanged.
+- Keep the Aether Atmosphere design, native Filament styles, scoped hooks and existing settings unchanged.
+- No core modifications or new migrations. Live rc.5 UI and lifecycle tests are pending; existing screenshots document rc.4.
+
+
 ## 0.4.0 — Aether Atmosphere (Pelican rc.4)
 
 - Pelican Panel v1.0.0-rc.4 compatibility target via the unchanged HasTheme contract.
