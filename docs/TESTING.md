@@ -1,6 +1,10 @@
 # Testing
 
-## Aether UI v0.4.0 — Atmosphere on rc.4
+## Aether UI v0.4.1 — rc.5 compatibility target
+
+The native plugin interfaces and theme service have the same source as rc.4. The existing screenshots and live proof below are from rc.4, not new rc.5 validation. Run PHP, Node and ZIP checks and test rc.5 login/2FA/devices, schedules, async file list, Monaco theme, console touch and restricted accounts in staging before release.
+
+## Historical: Aether UI v0.4.0 — Atmosphere on rc.4
 
 The v0.4.0 release is based on the successfully rendered Atmosphere beta.2 and four user-provided screenshots from a running Pelican rc.4 panel (Servers, Files, Console, plugin Settings). Files are in `docs/screenshots/`, with the provenance explained in `docs/SCREENSHOTS.md`. These captures verify the pictured dark-mode pages, **not** all functionality of a server, mobile access, light mode, or the full installation/upgrade/uninstall lifecycle.
 
