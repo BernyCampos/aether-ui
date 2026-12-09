@@ -1,6 +1,10 @@
 # Testing
 
-## Aether UI v0.4.1 — rc.5 compatibility target
+## Current target: Pelican 1.x
+
+Run PHP syntax, Node tests, package integrity and live admin/app/server theme selection, settings persistence, console, file editor, install/update/uninstall on Pelican 1.0.0. No live 1.0.0 verification is claimed.
+
+## Historical: Aether UI v0.4.1 — rc.5 compatibility target
 
 The native plugin interfaces and theme service have the same source as rc.4. The existing screenshots and live proof below are from rc.4, not new rc.5 validation. Run PHP, Node and ZIP checks and test rc.5 login/2FA/devices, schedules, async file list, Monaco theme, console touch and restricted accounts in staging before release.
 

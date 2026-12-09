@@ -5,14 +5,14 @@ const fs = require('node:fs');
 const path = require('node:path');
 const read = p => fs.readFileSync(path.join(__dirname, '..', p), 'utf8');
 
-test('Aether Atmosphere 0.4.1 targets the Pelican rc.5 theme picker', () => {
+test('Aether Atmosphere 0.4.2 targets the Pelican 1.x theme picker', () => {
     const manifest = JSON.parse(read('plugin.json'));
     assert.equal(manifest.id, 'aether-ui');
     assert.equal(manifest.category, 'theme');
     assert.equal(manifest.api_version, 1);
-    assert.equal(manifest.version, '0.4.1');
+    assert.equal(manifest.version, '0.4.2');
     assert.doesNotMatch(manifest.description, /preview|beta|test build/i);
-    assert.equal(manifest.panel_version, '1.0.0-rc.5');
+    assert.equal(manifest.panel_version, '^1.0.0');
     assert.equal(manifest.update_url, 'https://pelican.dev/plugins/aether-ui/update.json');
     assert.equal(JSON.parse(read('package.json')).version, manifest.version);
     assert.ok(!('meta' in manifest));
@@ -70,7 +70,7 @@ test('Atmosphere particle effects are configurable and honor user motion prefere
 });
 
 
-test('0.4.1 release documentation includes all real panel screenshots', () => {
+test('0.4.2 release documentation includes all real panel screenshots', () => {
     const gallery = read('docs/SCREENSHOTS.md');
     const readme = read('README.md');
     for (const name of ['aether-servers.webp','aether-files.webp','aether-console.webp','aether-settings.webp']) {
