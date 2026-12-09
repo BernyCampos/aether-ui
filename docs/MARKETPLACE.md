@@ -3,7 +3,7 @@
 **Name:** Aether UI  
 **Author:** BernyC  
 **Category:** Theme  
-**Version:** 0.4.1  
+**Version:** 0.4.2  
 **License:** MIT
 
 ## Description
@@ -12,17 +12,17 @@ Aether UI Atmosphere is a customizable light and dark theme for Pelican Panel, c
 
 This release keeps file browsing and search in compact rows with inline actions, aligns file metadata, and prevents table headers from breaking into individual letters. Dense tables adapt to narrow screens. English and Spanish interface text follows the active Pelican language, with English fallback for other locales.
 
-**Compatibility:** Pelican Panel 1.0.0-rc.5, plugin API 1. **License:** MIT.
+**Compatibility:** Pelican Panel ^1.0.0, plugin API 1. **License:** MIT.
 
 ## Download and install
 
-Download `aether-ui-0.4.1.zip`, import it in **Admin → Plugins**, complete installation or the update action, and enable Aether UI. Select Aether in the new native theme picker, let Pelican finish building assets, and hard-refresh the browser. Existing Aether settings are kept. Back up the panel and export settings before updating.
+Download `aether-ui-0.4.2.zip`, import it in **Admin → Plugins**, complete installation or the update action, and enable Aether UI. Select Aether in the new native theme picker, let Pelican finish building assets, and hard-refresh the browser. Existing Aether settings are kept. Back up the panel and export settings before updating.
 
 The `-source.zip` archive and GitHub's automatic source archives are for development. `SHA256SUMS.txt` contains checksums for both packaged archives.
 
 ## Installation troubleshooting
 
-- **ZIP or compatibility error:** use the install ZIP and confirm Pelican 1.0.0-rc.5/API 1; do not bypass compatibility by editing the manifest.
+- **ZIP or compatibility error:** use the install ZIP and confirm Pelican ^1.0.0/API 1; do not bypass compatibility by editing the manifest.
 - **Build failure or unchanged styles:** check the panel's Node/Yarn environment and build error, correct ownership or missing dependencies, retry the native installation, and refresh cached assets.
 - **Settings do not save:** the PHP worker must be able to write `storage/app/aether-ui`, its lock file and temporary files. Avoid world-writable permissions.
 - **HTTP 500 / JSON syntax error:** identify the failing file in the trace. Restore a malformed plugin manifest from its trusted release or restore an Aether settings backup. Leftover directories from other plugins can still be discovered.

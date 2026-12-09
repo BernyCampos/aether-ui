@@ -1,3 +1,16 @@
+# Aether UI v0.4.2 — Pelican 1.x compatibility
+
+**Panel constraint:** `^1.0.0` · **Plugin API:** 1.
+
+- Allow stable Pelican 1.x versions, excluding 2.0.0.
+- Preserve theme isolation, native theme selector, appearance and settings; no core changes or new migrations.
+- Upstream rc.5 to 1.0.0 comparison leaves HasTheme, HasPluginSettings, ThemeService and EnvironmentWriterTrait unchanged.
+- Verify PHP, Node and archive checks before publication. Live 1.0.0 and future minor release verification remains pending.
+
+Install `aether-ui-0.4.2.zip`, not the source archive. Pelican Hub's hosted update feed must be updated separately. Use v0.4.1 for rc.5.
+
+## Previous release
+
 # Aether UI v0.4.1 — Pelican rc.5 compatibility
 
 **Pelican Panel:** `1.0.0-rc.5` (exact target) · **Plugin ID:** `aether-ui` · **API:** 1 · **License:** MIT.
